@@ -1,129 +1,77 @@
-@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;700&display=swap');
-
-:root {
-    --cor-de-fundo: #1E1E1E;
-    --verde: #6FFF57;
-    --branco: #FFFFFF;
-    --botao-ativo: #3A375E;
-    --botao-inativo: rgba(58, 55, 94, 0.5);
-    --texto-fundo: rgba(58, 55, 94, 0.3);
-}
-
 body {
-    background-color: var(--cor-de-fundo);
-    color: var(--branco);
-    font-family: 'Chakra Petch', sans-serif;
-}
-
-
-.conteudo-principal {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    max-width: 1200px;
-    width: 100%;
-    margin: 0 auto;
-}
-
-.titulo-principal {
-    text-align: left;
-    width: 100%;
-    font-size: 32px;
-}
-
-.titulo-principal span {
-    color: var(--verde);
-}
-
-
-.botao {
-    font-family: 'Chakra Petch', sans-serif;
-    background-color: var(--botao-inativo);
-    color: var(--branco);
+    background-color: #0c1017;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
     display: flex;
     justify-content: center;
-    padding: 1em;
-    font-size: 18px;
     align-items: center;
-    width: 100%;
-    border-bottom: 4px solid var(--botao-ativo);
-    border-left: 2px solid var(--botao-ativo);
-    border-right: 2px solid var(--botao-ativo);
-    border-top: none;
+    min-height: 100vh;
+    margin: 0;
 }
 
-.botao:first-child {
-    border-radius: 40px 40px 0 0;
+.caixa-principal {
+    background-color: #151b26;
+    width: 90%;
+    max-width: 600px;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
 }
 
-.botoes {
+h1 {
+    color: #00d2ff;
+    margin-bottom: 20px;
+}
+
+.caixa-inicial {
     display: block;
 }
 
-.botao.ativo{
-    background-color: var(--botao-ativo);
-    border-bottom: 4px solid var(--verde);
+.texto-inicial {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    text-align: justify;
 }
 
-.abas-textos{
-    background-color: var(--texto-fundo);
-    padding: 40px;
-    border-radius: 0 0 40px 40px;
-}
-.aba-conteudo.ativo{
-    display:block;
+.caixa-perguntas {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    line-height: 1.5;
 }
 
-.aba-conteudo{
+.caixa-alternativas button,
+.btn-iniciar,
+.btn-jogar-novamente {
+    background-color: #222c3d;
+    color: #ffffff;
+    border: 1px solid #00d2ff;
+    padding: 12px 20px;
+    margin: 8px 0;
+    width: 100%;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.caixa-alternativas button:hover,
+.btn-iniciar:hover,
+.btn-jogar-novamente:hover {
+    background-color: #00d2ff;
+    color: #0c1017;
+    font-weight: bold;
+}
+
+.caixa-resultado {
     display: none;
+    margin-top: 20px;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    text-align: left;
 }
 
-.aba-conteudo-titulo-principal{
-    font-size: 28px;
-    text-align: center;
-}
-.aba-conteudo-titulo-secundario{
-    text-align: center;
-    color: var(--verde);#style.css
-
-    text-transform: uppercase;
-}
-
-.contador{
-    display:flex;
-    justify-content: center;
-    flex-wrap: wrap;
-}
-.contador-digito{
-    padding: 0 16px;
-    text-align: center;
-    min-width: 100px;
-}
-
-.contador-digito-numero{
-    font-size: 80px;
-    margin: 0;
-
-}
-
-.contador-digito-texto{
-    color: var(--verde);
-    font-size: 20px;
-    margin: 0;
-
-}
-
-@media screen and (min-width: 768px) {
-    .botoes {
-        display: flex;
-    }
-
-    .botao:first-child {
-        border-radius: 40px 0 0 0;
-    }
-
-    .botao:last-child {
-        border-radius: 0 40px 0 0;
-    }
+.btn-jogar-novamente {
+    margin-top: 20px;
 }
